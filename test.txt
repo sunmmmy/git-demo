@@ -1,6 +1,3 @@
-git config --global user.name "sunmmmy"
-git config --global user.email "sunmy7031@163.com"
-
 我的第一个Git项目
 Hello Git!
-
+git-demo
